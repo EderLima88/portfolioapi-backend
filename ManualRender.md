@@ -13,7 +13,7 @@ O Render só permite **um banco de dados gratuito por conta**. Deletar o portifo
 ## **2: Criar o Novo Banco (portifolio-db-v3)**
 1. No topo do painel do Render, clicar no botão **New +** e escolha **PostgreSQL**.
 1. Preencher os campos exatamente:
-   1. **Name:** portifolio-db-v3
+   1. **Name:** portifolio-db-v?
    1. **Database:** portfolio\_db
    1. **User:** eder
    1. **Region:** Escolher a **mesma região** onde está o projeto Java portfolioapi-eder (geralmente *Ohio - us-east-2* ou *Oregon*).
